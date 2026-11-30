@@ -92,3 +92,5 @@ row = 5
 for i in range(row):
      if i == 0 or i == row -1:
           print("*" * row)
+     else:
+          print("*" + " " * (row-2) + "*")     
