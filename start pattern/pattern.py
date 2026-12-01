@@ -95,4 +95,6 @@ for i in range(row):
      else:
           print("*" + " " * (row-2) + "*")    
 
-# 2. Hollow Pyramid           
+# 2. Hollow Pyramid      
+row = 5
+     
