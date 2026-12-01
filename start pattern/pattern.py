@@ -103,3 +103,5 @@ for i in range(1, row + 1):
      if i == 1:
           print(leading_space + "*")
      elif i == row:
+           print("*" * (2 * row -1 ))
+     else:
