@@ -93,4 +93,6 @@ for i in range(row):
      if i == 0 or i == row -1:
           print("*" * row)
      else:
-          print("*" + " " * (row-2) + "*")     
+          print("*" + " " * (row-2) + "*")    
+
+# 2. Hollow Pyramid           
