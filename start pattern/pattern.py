@@ -97,4 +97,7 @@ for i in range(row):
 
 # 2. Hollow Pyramid      
 row = 5
-     
+
+for i in range(1, row + 1):
+     leading_space = " " * (row - i)
+     if i == 1:
