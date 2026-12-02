@@ -127,3 +127,4 @@ for i in range(1, row+1):
 # Continuous Number Triangle (Floyd's Triangle)
 row = 4
 num = 1
+for i in range(1, row+1):
