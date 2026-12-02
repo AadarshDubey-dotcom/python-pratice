@@ -124,4 +124,6 @@ for i in range(1, row+1):
           print(j, end=" ")
      print()     
 
-# Continuous Number Triangle (Floyd's Triangle     
+# Continuous Number Triangle (Floyd's Triangle)
+row = 4
+num = 1
