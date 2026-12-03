@@ -134,3 +134,4 @@ for i in range(1, row+1):
      print()     
 
 #Inverted Triangle Patterns
+n = 5
