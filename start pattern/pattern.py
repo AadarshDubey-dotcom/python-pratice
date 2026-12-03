@@ -132,3 +132,5 @@ for i in range(1, row+1):
           print(num, end=" ")
           num += 1
      print()     
+
+#Inverted Triangle Patterns
