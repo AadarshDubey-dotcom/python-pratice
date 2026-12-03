@@ -140,4 +140,5 @@ for i in range(n, 0, -1):
           print("*", end=" ")
      print()     
 
-# .2: Reverse Number Triangle     
+# .2: Reverse Number Triangle 
+n = 5    
