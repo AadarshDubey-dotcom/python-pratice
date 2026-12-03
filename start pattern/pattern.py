@@ -135,3 +135,4 @@ for i in range(1, row+1):
 
 #Inverted Triangle Patterns
 n = 5
+for i in range(n, 0, -1):
